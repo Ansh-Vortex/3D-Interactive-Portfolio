@@ -25,34 +25,11 @@ const projects: Project[] = [
     live: "https://vortex-game-analyzer.onrender.com/",
   },
   {
-    id: "bday-template",
-    category: "Template",
-    title: "Birthday Website",
-    src: "/assets/projects/birthday.png",
-    github: "https://github.com/Ansh-Vortex/bday-project-template",
-    live: "https://bday-template-iota.vercel.app/",
-  },
-  {
-    id: "love-lens",
-    category: "Analyzer",
-    title: "Love Lens",
-    src: "/assets/projects/love-lens.png",
-    github: "https://github.com/Ansh-Vortex/LoveLens",
-    live: "https://lovee-lens.vercel.app/",
-  },
-  {
     id: "optivai",
     category: "Founder",
     title: "Optivai",
     src: "/assets/projects/optivai.png",
     live: "https://optivai.in",
-  },
-  {
-    id: "r8-devs",
-    category: "Community",
-    title: "R8 Devs",
-    src: "/assets/projects/r8devs.png",
-    live: "https://r8dev.tech",
   },
 ];
 

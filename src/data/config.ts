@@ -36,7 +36,7 @@ const config = {
   },
   social: {
     instagram: "https://instagram.com/anshvortex",
-    telegram: "https://t.me/highoncodesadd",
+    telegram: "https://t.me/vortexcode",
     github: "https://github.com/Ansh-Vortex",
   },
 };
